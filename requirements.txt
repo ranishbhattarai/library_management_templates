@@ -1,0 +1,14 @@
+# Core Framework
+Django==6.0.1
+
+# Image Processing
+Pillow==10.2.0
+
+# Database (Production)
+# psycopg2-binary==2.9.9  # Uncomment for PostgreSQL support
+
+# WSGI HTTP Server (Production)
+# gunicorn==21.2.0  # Uncomment for production deployment
+
+# Environment Variables (Optional)
+# python-decouple==3.8  # Uncomment for .env file support
